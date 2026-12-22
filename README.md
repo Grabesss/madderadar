@@ -1,4 +1,4 @@
-# MaddeRadar — ToS & Contract Trap Spotter
+﻿# MaddeRadar — ToS & Contract Trap Spotter
 
 YZM301 — Yazılım Mühendisliği Gerçekleme ve Test **Ödev 4** kapsamında geliştirilmiş, kullanım koşullarını ve gizlilik politikalarını **orijinal metinden birebir alıntı kanıtıyla** analiz eden **Chrome Uzantısı (Manifest V3)** + canlı web demosu.
 
@@ -7,7 +7,7 @@ YZM301 — Yazılım Mühendisliği Gerçekleme ve Test **Ödev 4** kapsamında 
 - **Canlı Web Demo:** `https://grabesss.github.io/madderadar/`
 - **GitHub Repo:** `https://github.com/Grabesss/madderadar`
 - **Mini Eval Raporu:** [eval/MINI_EVAL.md](eval/MINI_EVAL.md)
-- **Demo Video:** *(yerel kayıt: `demo-video/madderadar-demo.webm`)*
+- **Demo Video:** https://youtu.be/wBr54B1U4eQ
 
 ## Mimari & Veri Akışı
 ```mermaid

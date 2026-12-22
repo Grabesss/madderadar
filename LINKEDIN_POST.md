@@ -1,4 +1,4 @@
-# LinkedIn Paylaşım Taslağı — Ödev 4: MaddeRadar
+﻿# LinkedIn Paylaşım Taslağı — Ödev 4: MaddeRadar
 
 Hiç okumadan "Kabul Ediyorum" dediğimiz kullanım koşullarında gerçekte neler yazıyor?
 
@@ -11,7 +11,7 @@ Dr. Nurettin Şenyer hocamızın **YZM301** dersi için geliştirdiğim **MaddeR
 - **5 Gerçek ToS Mini Eval:** Spotify, Netflix, Adobe, Discord ve TikTok üzerinde `TP=20, FN=0, FP=0`.
 
 Bağlantılar:
-- 🎬 Demo Video: `[YouTube linkini buraya ekle]`
+- 🎬 Demo Video: https://youtu.be/wBr54B1U4eQ
 - 🌐 Canlı Demo: `https://grabesss.github.io/madderadar/`
 - 💻 Kaynak Kod: `https://github.com/Grabesss/madderadar`
 
